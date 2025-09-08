@@ -1,0 +1,52 @@
+h1{
+ background-color: #0a4bd881;
+ text-align:center;
+ padding: 10px;
+ width: auto;
+font-family: 'Times New Roman', Times, serif;
+ 
+}
+.h11{
+    color: rgb(242, 242, 245);
+   width: auto;
+   height: auto;
+   background-image: url('image/image of book.jpg');
+  background-size: cover;
+}
+#c1{
+    background-color: brown;
+    text-align: center;
+    width: 50%;
+    font-weight: bold;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+}
+.purple{
+    color: rgba(175, 7, 181, 0.833);
+    font-weight: bolder;
+}
+input,label{
+     color:red;
+}
+.blog{
+    background-color: rgb(69, 7, 127);
+    color: rgb(27, 2, 2);
+    font-weight: bolder;
+    border:3.20px solid rgb(14, 1, 1);
+    border-radius: 10px;
+     margin: 10px 50px 20px;
+    text-align: justify;
+    padding: 20px;
+}
+form{
+    background-color: rgb(10, 46, 97);
+    color: aliceblue;
+    border: 5px solid #f2eeee;
+    border-radius: 20px;
+    margin: 50px 20px 30px;
+    text-align: justify;
+    padding: 20px;
+    box-shadow:10px 10px 20px;
+    width: 650px;
+    height: 250px;
+}
